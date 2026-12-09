@@ -1,0 +1,22 @@
+# Qt Creator 个人配置（含本机路径，不应提交）
+*.pro.user
+*.pro.user.*
+
+# qmake / MinGW 构建产物
+build*/
+Makefile*
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+
+# Qt 自动生成
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# 系统文件
+Thumbs.db
+.DS_Store

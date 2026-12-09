@@ -1,0 +1,56 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/app.ico</file>
+        <file>res/bg.wav</file>
+        <file>res/bomb.wav</file>
+        <file>res/bomb-1.png</file>
+        <file>res/bomb-2.png</file>
+        <file>res/bomb-3.png</file>
+        <file>res/bomb-4.png</file>
+        <file>res/bomb-5.png</file>
+        <file>res/bomb-6.png</file>
+        <file>res/bomb-7.png</file>
+        <file>res/bullet_1.png</file>
+        <file>res/bullet_2.png</file>
+        <file>res/bullet_3.png</file>
+        <file>res/bullet_4.png</file>
+        <file>res/bullet_5.png</file>
+        <file>res/bullet_6.png</file>
+        <file>res/bullet_7.png</file>
+        <file>res/bullet_8.png</file>
+        <file>res/bullet_9.png</file>
+        <file>res/bullet_10.png</file>
+        <file>res/bullet_11.png</file>
+        <file>res/bullet_12.png</file>
+        <file>res/bullet_13.png</file>
+        <file>res/bullet_14.png</file>
+        <file>res/game.ico</file>
+        <file>res/hero_bullet_7.png</file>
+        <file>res/img_bg_level_1.jpg</file>
+        <file>res/img_bg_level_2.jpg</file>
+        <file>res/img_bg_level_3.jpg</file>
+        <file>res/img_bg_level_4.jpg</file>
+        <file>res/img_bg_level_5.jpg</file>
+        <file>res/img-plane_1.png</file>
+        <file>res/img-plane_2.png</file>
+        <file>res/img-plane_3.png</file>
+        <file>res/img-plane_4.png</file>
+        <file>res/img-plane_5.png</file>
+        <file>res/img-plane_6.png</file>
+        <file>res/img-plane_7.png</file>
+        <file>res/8a8b28c2-a8ff-42a1-9b4c-0112f74a10b7.jpg</file>
+        <file>res/c58f25b8-7e92-49b5-b2a5-aa93675a00d3.png</file>
+        <file>res/hero_1.png</file>
+        <file>res/hero_2.png</file>
+        <file>res/hero_3.png</file>
+        <file>res/hero_4.png</file>
+        <file>res/hero_5.png</file>
+        <file>res/10001.jpg</file>
+        <file>res/10002.jpg</file>
+        <file>res/QQ图片20240701153541.jpg</file>
+        <file>res/下载.jpg</file>
+        <file>res/OIP-C.jpg</file>
+        <file>res/OIP-C (1).jpg</file>
+        <file>res/boss.png</file>
+    </qresource>
+</RCC>
